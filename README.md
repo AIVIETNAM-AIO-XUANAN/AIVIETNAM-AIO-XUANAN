@@ -25,8 +25,8 @@
   <img src="https://images.credly.com/images/15be784f-500d-4f48-a6b2-37c0e28920a8/blob" height="70">
   <img src="https://images.credly.com/images/daf72dd3-7ca3-4fd2-8f2d-3bd54b170bfa/blob" height="70">
   <img src="https://images.credly.com/images/1e8d730b-58fc-48b8-be32-cc8758f90229/blob" height="70">
-  <img src="https://images.credly.com/images/54fdb971-fd75-4c35-88d3-a26abf11dfc8/image.png" height="70">
-  <img src="https://images.credly.com/images/0539b44f-0413-478b-aeb4-d1184abc5d8b/image.png" height="70">
+  <img src="https://images.credly.com/images/54fdb971-fd75-4c35-88d3-a26abf11dfc8/image.png" height="80">
+  <img src="https://images.credly.com/images/0539b44f-0413-478b-aeb4-d1184abc5d8b/image.png" height="80">
 </p>
 
 ## 🏆 Other Credentials
