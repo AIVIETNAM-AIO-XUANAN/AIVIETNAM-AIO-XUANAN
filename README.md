@@ -20,28 +20,3 @@
   <img src="https://images.credly.com/images/daf72dd3-7ca3-4fd2-8f2d-3bd54b170bfa/blob" height="70">
   <img src="https://images.credly.com/images/1e8d730b-58fc-48b8-be32-cc8758f90229/blob" height="70">
 </p>
-
-## 📬Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/vuongbd2007/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="mailto:vuongbachdoan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-red?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/vbachdoan">
-    <img src="https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github" alt="GitHub">
-  </a>
-</p>
-
-![](https://visitor-badge.glitch.me/badge?page_id=vuongbachdoan.vuongbachdoan)
-
-<p align="center">
-  <sub>Showing 27 public badge(s) from Credly. Source: <a href="https://www.credly.com/users/duy-khiem">Credly profile</a>.</sub>
-</p>
-<!-- credly-badges:end -->
-
-<p align="center">
-   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Quote">
-</p>
