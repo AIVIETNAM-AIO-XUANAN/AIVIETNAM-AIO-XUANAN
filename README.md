@@ -49,5 +49,6 @@
 </p>
 
 <div align="center">
-  <img width=390 src="https://github-readme-streak-stats.herokuapp.com?user=AIVIETNAM-AIO-XUANAN&theme=transparent&hide_border=true&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D" alt="streak stats"/>
+  <img width=300 src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIVIETNAM-AIO-XUANAN&theme=transparent"/>
+    <img width=300 src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AIVIETNAM-AIO-XUANAN&theme=transparent"/>
 </div>
